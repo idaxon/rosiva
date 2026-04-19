@@ -94,7 +94,11 @@ export default function HeroSection() {
 
         @media (max-width: 768px) {
           .hero {
-            min-height: 85vh;
+            min-height: 100dvh;
+          }
+          
+          .hero__video {
+            transform: scale(1.25);
           }
         }
       `}</style>
